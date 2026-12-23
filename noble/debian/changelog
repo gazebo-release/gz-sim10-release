@@ -1,3 +1,9 @@
+gz-sim10 (10.8.0-1~noble) noble; urgency=medium
+
+  * gz-sim10 10.8.0-1 release
+
+ -- Luca Della Vedova <lucadv@intrinsic.ai>  Wed, 23 Dec 2026 10:10:16 +0800
+
 gz-sim10 (10.7.0-1~noble) noble; urgency=medium
 
   * gz-sim10 10.7.0-1 release
